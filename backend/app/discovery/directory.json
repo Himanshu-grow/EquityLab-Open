@@ -1,0 +1,387 @@
+{
+  "INFY": {
+    "symbol": "INFY",
+    "bse": "500209",
+    "isin": "INE009A01021",
+    "sector": "Technology",
+    "name": "Infosys Limited",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500209_2342026204642_IFIndAs.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE009A01021/financial_results/quarterly/fourth-2025-26/Integrated_Finance_Ind_As_500209_2342026204642_IFIndAs.xml",
+        "filing_date": "2026-04-23",
+        "sha256": "84c61f6869218fea81e1c717599ecd1d4d83a308d767f56abe68d8831f288328"
+      },
+      {
+        "year": 2025,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500209_1062025192516_IFIndAs.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE009A01021/financial_results/quarterly/fourth-2024-25/Integrated_Finance_Ind_As_500209_1062025192516_IFIndAs.xml",
+        "filing_date": "2025-04-17",
+        "sha256": "d3d499998e72a83e9ecf2466ffb3bd8fa1da36f06aafeef3158dfff8a0c3f509"
+      },
+      {
+        "year": 2024,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INDAS_104589_1099938_19042024112830.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE009A01021/financial_results/quarterly/fourth-2023-24/INDAS_104589_1099938_19042024112830.xml",
+        "filing_date": "2024-04-19",
+        "sha256": "76b50cfcb43c474f7db3203627fe300165dcc54e7890d71eae416d7b838bb977"
+      },
+      {
+        "year": 2023,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INDAS_90708_818546_14042023103840.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE009A01021/financial_results/quarterly/fourth-2022-23/INDAS_90708_818546_14042023103840.xml",
+        "filing_date": "2023-04-14",
+        "sha256": "13d23ab318af8be5bb76f316306aa6c79bb1014b72e8bef1080a68ac749967ab"
+      },
+      {
+        "year": 2022,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INDAS_83516_634679_13042022084838_WEB.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE009A01021/financial_results/quarterly/fourth-2021-22/INDAS_83516_634679_13042022084838_WEB.xml",
+        "filing_date": "2022-04-13",
+        "sha256": "cecc99280ea7092ff00a4f00e8dafc949f892bfc3d72f2733b5750f4571f9b5a"
+      }
+    ]
+  },
+  "TCS": {
+    "symbol": "TCS",
+    "bse": "532540",
+    "isin": "INE467B01029",
+    "sector": "Technology",
+    "name": "Tata Consultancy Services Limited",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532540_942026234049_IFIndAs.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE467B01029/financial_results/quarterly/fourth-2025-26/Integrated_Finance_Ind_As_532540_942026234049_IFIndAs.xml",
+        "filing_date": "2026-04-09",
+        "sha256": "3f594f04a0c44e164de6ce3350807bd28c371ec71bbebfb105c2a430617a2985"
+      },
+      {
+        "year": 2025,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_532540_1062025191644_IFIndAs.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE467B01029/financial_results/quarterly/fourth-2024-25/Integrated_Finance_Ind_As_532540_1062025191644_IFIndAs.xml",
+        "filing_date": "2025-04-11",
+        "sha256": "bb2375a7f78a004b9f5bafab4a2aab0d5d493ca7ad52796bb8d1d44c33d40fb3"
+      },
+      {
+        "year": 2024,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INDAS_104549_1090527_12042024090154.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE467B01029/financial_results/quarterly/fourth-2023-24/INDAS_104549_1090527_12042024090154.xml",
+        "filing_date": "2024-04-12",
+        "sha256": "0dcc4c0858a8477511efad7b71d1172a570fb7bf64bd88565317ce80b6e89f23"
+      },
+      {
+        "year": 2023,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INDAS_90701_817055_13042023124544.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE467B01029/financial_results/quarterly/fourth-2022-23/INDAS_90701_817055_13042023124544.xml",
+        "filing_date": "2023-04-13",
+        "sha256": "f2fc66575f48f7ef46e804d76925ab614962c84d33b25cba35f99d5521b3c425"
+      },
+      {
+        "year": 2022,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INDAS_83500_631239_12042022125732_WEB.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE467B01029/financial_results/quarterly/fourth-2021-22/INDAS_83500_631239_12042022125732_WEB.xml",
+        "filing_date": "2022-04-12",
+        "sha256": "39a29c97908a951624b65024aae5b34cd0b2c51f8643a9fcdccdee6a36708ae6"
+      }
+    ]
+  },
+  "ITC": {
+    "symbol": "ITC",
+    "bse": "500875",
+    "isin": "INE154A01025",
+    "sector": "Consumer",
+    "name": "ITC Limited",
+    "note": "FY 2025 profit includes discontinued operations. Take care when comparing growth.",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1670766_21052026063229_WEB.xml",
+        "download": "https://raw.githubusercontent.com/ankeetydv-fin/NSE_XBRL_parser/b20a9e13fef8f804685b7d7c2278595b1b9a002e/data/raw/nse/xbrl/ITC/2026-03-31/consolidated/audited/Original/filing.xml",
+        "filing_date": "2026-05-21",
+        "sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7"
+      },
+      {
+        "year": 2025,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1447370_22052025061857_WEB.xml",
+        "download": "https://raw.githubusercontent.com/ankeetydv-fin/NSE_XBRL_parser/b20a9e13fef8f804685b7d7c2278595b1b9a002e/data/raw/nse/xbrl/ITC/2025-03-31/consolidated/audited/Original/filing.xml",
+        "filing_date": "2025-05-22",
+        "sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e"
+      },
+      {
+        "year": 2024,
+        "provider": "Issuer IR",
+        "source_url": "https://itcportal.com/content/dam/itc-corporate/pdfs/press-release/2024/ITC-Financial-Result-Q4-FY2024-cfs.pdf",
+        "filing_date": "2024-05-23",
+        "sha256": "33b8436f70b5acb8cea2c918eee90158d00d19b4ac32ff63f6527e9b3c3cc4ab",
+        "pages": [
+          1,
+          4,
+          5
+        ],
+        "unit": "crore"
+      },
+      {
+        "year": 2023,
+        "provider": "Issuer IR",
+        "source_url": "https://itcportal.com/content/dam/itc-corporate/pdfs/press-release/2024/ITC-Financial-Result-Q4-FY2024-cfs.pdf",
+        "filing_date": "2024-05-23",
+        "sha256": "33b8436f70b5acb8cea2c918eee90158d00d19b4ac32ff63f6527e9b3c3cc4ab",
+        "pages": [
+          1,
+          4,
+          5
+        ],
+        "unit": "crore"
+      },
+      {
+        "year": 2022,
+        "provider": "Issuer IR",
+        "source_url": "https://itcportal.com/content/dam/itc-corporate/press-release/itc-financial-result-q4-fy2023-cfs.pdf",
+        "filing_date": "2023-05-16",
+        "sha256": "3c5991283e2812b0a5d297d582a5c99788c09430cfbad09dbcb005896ff483c2",
+        "pages": [
+          1,
+          4,
+          5
+        ],
+        "unit": "crore"
+      }
+    ]
+  },
+  "GROWW": {
+    "symbol": "GROWW",
+    "bse": "544603",
+    "isin": "INE0HOQ01053",
+    "sector": "Financials",
+    "name": "Billionbrains Garage Ventures Limited",
+    "note": "Both years use the FY 2026 report. FY 2026 total debt is unavailable because one debt securities value is a dash.",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "Issuer IR",
+        "source_url": "https://resources.groww.in/web-assets/media-library/2026/4/Q4%20FY26%20Financial%20Results.pdf",
+        "filing_date": "2026-04-20",
+        "sha256": "8d864bb9d0d2a41bf2d498705973cc9ddeb6721531b3dd43a1911c50e4a4714c",
+        "pages": [
+          8,
+          9,
+          10
+        ],
+        "unit": "million"
+      },
+      {
+        "year": 2025,
+        "provider": "Issuer IR",
+        "source_url": "https://resources.groww.in/web-assets/media-library/2026/4/Q4%20FY26%20Financial%20Results.pdf",
+        "filing_date": "2026-04-20",
+        "sha256": "8d864bb9d0d2a41bf2d498705973cc9ddeb6721531b3dd43a1911c50e4a4714c",
+        "pages": [
+          8,
+          9,
+          10
+        ],
+        "unit": "million"
+      }
+    ]
+  },
+  "ICICIBANK": {
+    "symbol": "ICICIBANK",
+    "bse": "532174",
+    "isin": "INE090A01021",
+    "sector": "Banking",
+    "name": "ICICI Bank Limited",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFBankingDuplicateUploadDocument/IFBanking_532174_28042026113301_IFBanking.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE090A01021/financial_results/quarterly/fourth-2025-26/IFBanking_532174_28042026113301_IFBanking.xml",
+        "filing_date": "2026-04-18",
+        "sha256": "ae0960714bd34799b085339cc71329d3f599625fb35c6e04d55f6340cbe42d3c"
+      },
+      {
+        "year": 2025,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFBankingDuplicateUploadDocument/IFBanking_532174_262025185538_IFBanking.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE090A01021/financial_results/quarterly/fourth-2024-25/IFBanking_532174_262025185538_IFBanking.xml",
+        "filing_date": "2025-04-19",
+        "sha256": "8fcf9d379f36e679feef306095d9a638b27850696700a0ad19260dccd570eaab"
+      },
+      {
+        "year": 2024,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/BANKING_104871_1110097_27042024050106.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE090A01021/financial_results/quarterly/fourth-2023-24/BANKING_104871_1110097_27042024050106.xml",
+        "filing_date": "2024-04-27",
+        "sha256": "4c8f465988afa48927b747889c30a3572d6d7ccc9dc302fb25210415593f67a0"
+      }
+    ]
+  },
+  "HDFCBANK": {
+    "symbol": "HDFCBANK",
+    "bse": "500180",
+    "isin": "INE040A01034",
+    "sector": "Banking",
+    "name": "HDFC Bank Limited",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFBankingDuplicateUploadDocument/IFBanking_500180_28042026113318_IFBanking.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE040A01034/financial_results/quarterly/fourth-2025-26/IFBanking_500180_28042026113318_IFBanking.xml",
+        "filing_date": "2026-04-18",
+        "sha256": "ca3719955bf95caad8f13b055b99dc2d0b80b082261b423085640579fe275449"
+      },
+      {
+        "year": 2025,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFBankingDuplicateUploadDocument/IFBanking_500180_262025185541_IFBanking.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE040A01034/financial_results/quarterly/fourth-2024-25/IFBanking_500180_262025185541_IFBanking.xml",
+        "filing_date": "2025-04-19",
+        "sha256": "15916a03711f2bd76e58c46e4a64c47a334a6fe7f4a1c31161608d43a72d600f"
+      },
+      {
+        "year": 2024,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/BANKING_104624_1105245_21042024035835.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE040A01034/financial_results/quarterly/fourth-2023-24/BANKING_104624_1105245_21042024035835.xml",
+        "filing_date": "2024-04-21",
+        "sha256": "4168d3542b232b35100a82faa1aaafd13666bdede2d919f88723ee7f1f90c3a4"
+      }
+    ]
+  },
+  "AXISBANK": {
+    "symbol": "AXISBANK",
+    "bse": "532215",
+    "isin": "INE238A01034",
+    "sector": "Banking",
+    "name": "Axis Bank Limited",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "Issuer IR",
+        "source_url": "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/quarterly-result/2025-2026/audited-financial-results-for-the-quarter-ended-31st-march-2026.pdf",
+        "filing_date": "2026-04-25",
+        "sha256": "16eb7484a40c627d68effd3aeeb4dd6782c1f940ffc9d447b63234836942a79d",
+        "pages": [
+          7,
+          8,
+          10
+        ],
+        "unit": "crore"
+      },
+      {
+        "year": 2025,
+        "provider": "Issuer IR",
+        "source_url": "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/quarterly-result/2025-2026/audited-financial-results-for-the-quarter-ended-31st-march-2026.pdf",
+        "filing_date": "2026-04-25",
+        "sha256": "16eb7484a40c627d68effd3aeeb4dd6782c1f940ffc9d447b63234836942a79d",
+        "pages": [
+          7,
+          8,
+          10
+        ],
+        "unit": "crore"
+      },
+      {
+        "year": 2024,
+        "provider": "Issuer IR",
+        "source_url": "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/corporate-announcements/intimation-to-stock-exchanges-related-to-material-events/financial-results-for-the-quarter-and-year-ended-march-31-2024---24-04-2024.pdf",
+        "filing_date": "2024-04-24",
+        "sha256": "4ce112fa80123ea92380ccc9503feb26b030a3753d85fcec4fdbcd77ead6c53d",
+        "pages": [
+          8,
+          9,
+          11
+        ],
+        "unit": "lakh"
+      },
+      {
+        "year": 2023,
+        "provider": "Issuer IR",
+        "source_url": "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/corporate-announcements/intimation-to-stock-exchanges-related-to-material-events/financial-results-for-the-quarter-and-year-ended-march-31-2024---24-04-2024.pdf",
+        "filing_date": "2024-04-24",
+        "sha256": "4ce112fa80123ea92380ccc9503feb26b030a3753d85fcec4fdbcd77ead6c53d",
+        "pages": [
+          8,
+          9,
+          11
+        ],
+        "unit": "lakh"
+      }
+    ]
+  },
+  "LT": {
+    "symbol": "LT",
+    "bse": "500510",
+    "isin": "INE018A01030",
+    "sector": "Industrials",
+    "name": "Larsen & Toubro Limited",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1663820_05052026073236_WEB.xml",
+        "download": "https://raw.githubusercontent.com/ankeetydv-fin/NSE_XBRL_parser/b20a9e13fef8f804685b7d7c2278595b1b9a002e/data/raw/nse/xbrl/LT/2026-03-31/consolidated/audited/Original/filing.xml",
+        "filing_date": "2026-05-05",
+        "sha256": "235f96d9a3998a78588465e852eee10420ea67b0774de257b3ae919db1ef80c9"
+      }
+    ]
+  },
+  "RELIANCE": {
+    "symbol": "RELIANCE",
+    "bse": "500325",
+    "isin": "INE002A01018",
+    "sector": "Energy",
+    "name": "Reliance Industries Limited",
+    "note": "FY 2023 uses the original revenue figure. The FY 2024 report presents a different FY 2023 comparative.",
+    "sources": [
+      {
+        "year": 2026,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500325_2442026225329_IFIndAs.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE002A01018/financial_results/quarterly/fourth-2025-26/Integrated_Finance_Ind_As_500325_2442026225329_IFIndAs.xml",
+        "filing_date": "2026-04-24",
+        "sha256": "561c058782c28770ea890a0186ca368f60654f4c9c4697cbf26898f47ce078a5"
+      },
+      {
+        "year": 2025,
+        "provider": "BSE",
+        "source_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500325_1262025135955_IFIndAs.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/bse/INE002A01018/financial_results/quarterly/fourth-2024-25/Integrated_Finance_Ind_As_500325_1262025135955_IFIndAs.xml",
+        "filing_date": "2025-04-25",
+        "sha256": "a64d5c163d8d6303c0bedb4dea284df693ddbca6e879156c304fb733241feade"
+      },
+      {
+        "year": 2024,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INDAS_104634_1106038_22042024074704.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE002A01018/financial_results/annual/2023-2024/INDAS_104634_1106038_22042024074704.xml",
+        "filing_date": "2024-04-22",
+        "sha256": "4b369085ff574580ab4d0364fc1a344125e13cd990efb31e37afba740ecb262d"
+      },
+      {
+        "year": 2023,
+        "provider": "NSE",
+        "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INDAS_90782_831396_21042023075933.xml",
+        "download": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/80a93617604a043936c03d1fca88aef558fdacca/data/raw/nse/INE002A01018/financial_results/quarterly/fourth-2022-23/INDAS_90782_831396_21042023075933.xml",
+        "filing_date": "2023-04-21",
+        "sha256": "6487f0a71df67921e02b2596f2049c3f870cf63e758c001c767f3e101a3c76ed"
+      }
+    ]
+  }
+}

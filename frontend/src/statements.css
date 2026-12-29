@@ -1,0 +1,40 @@
+.dialog.statement-dialog { width: min(780px, 100% - 32px); overflow-wrap: anywhere; }
+.dialog.statement-dialog.wide-preview { width: min(940px, 100% - 32px); }
+.scroll-tip { display: none; }
+.statement-dialog p, .statement-dialog small, .listing-fields small {
+  color: var(--muted); font-size: 12.5px; line-height: 1.55; margin-top: 4px;
+}
+.source-form { display: grid; gap: 14px; }
+.listing-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: end; }
+.listing-fields > * { min-width: 0; }
+.listing-fields input { width: 100%; }
+.listing-fields input[readonly] { color: var(--muted); }
+.source-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 0 0 22px; }
+.file-chooser {
+  position: relative; display: flex; flex-direction: row; align-items: center; justify-content: center;
+  min-height: 86px; border: 1px dashed #535360; border-radius: 12px; color: var(--ink); background: #ffffff03;
+}
+.file-chooser input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.file-chooser:focus-within, .file-chooser:hover { border-color: var(--silver); }
+.statement-dialog .dialog-actions { margin-top: 18px; }
+.statement-dialog .notice { margin: 15px 0 0; }
+.statement-dialog .table-scroll { min-width: 0; }
+.statement-dialog form, .source-form { grid-template-columns: minmax(0, 1fr); }
+.statement-preview td, .statement-preview th { white-space: nowrap; padding: 9px 12px; }
+.statement-preview th label { justify-content: flex-end; }
+.statement-preview small { display: block; font-size: 11px; }
+.statement-preview a { color: var(--silver); }
+.review-notes { border-left: 2px solid var(--warm); padding: 0 12px; max-height: 175px; overflow: auto; }
+.statement-dialog form { gap: 12px; }
+.statement-dialog .dialog-heading { margin-bottom: 14px; }
+.statement-dialog .statement-preview td, .statement-dialog .statement-preview th { padding-block: 7px; }
+.review-notes p { margin: 3px 0; }
+.map-fields { margin-block: 14px; color: var(--silver); font-size: 13px; }
+.map-fields summary { cursor: pointer; }
+.map-fields label { margin-top: 12px; }
+@media(max-width: 560px) {
+  .scroll-tip { display: inline; }
+  .listing-fields { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .statement-dialog .dialog-actions { justify-content: space-between; }
+  .statement-dialog th, .statement-dialog td { padding-inline: 8px; }
+}

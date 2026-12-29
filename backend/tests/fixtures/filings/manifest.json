@@ -1,0 +1,29 @@
+[
+  {
+    "symbol": "TCS",
+    "provider": "NSE",
+    "file": "TCS-FY2025.xml",
+    "period_end": "2025-03-31",
+    "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1412101_11042025074137_WEB.xml",
+    "mirror_url": "https://raw.githubusercontent.com/ankeetydv-fin/NSE_XBRL_parser/main/data/raw/nse/xbrl/TCS/2025-03-31/consolidated/audited/Original/filing.xml",
+    "sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+  },
+  {
+    "symbol": "ITC",
+    "provider": "NSE",
+    "file": "ITC-FY2025.xml",
+    "period_end": "2025-03-31",
+    "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1447370_22052025061857_WEB.xml",
+    "mirror_url": "https://raw.githubusercontent.com/ankeetydv-fin/NSE_XBRL_parser/main/data/raw/nse/xbrl/ITC/2025-03-31/consolidated/audited/Original/filing.xml",
+    "sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e"
+  },
+  {
+    "symbol": "INFY",
+    "provider": "BSE",
+    "file": "INFY-FY2025.xml",
+    "period_end": "2025-03-31",
+    "source_url": "https://www.bseindia.com/XBRLFILES/IFIndasDuplicateUploadDocument/Integrated_Finance_Ind_As_500209_1062025192516_IFIndAs.xml",
+    "mirror_url": "https://raw.githubusercontent.com/Jayadityas/Financial-results-extraction-using-NSE-BSE-APIs/main/data/raw/bse/INE009A01021/financial_results/quarterly/fourth-2024-25/Integrated_Finance_Ind_As_500209_1062025192516_IFIndAs.xml",
+    "sha256": "d3d499998e72a83e9ecf2466ffb3bd8fa1da36f06aafeef3158dfff8a0c3f509"
+  }
+]

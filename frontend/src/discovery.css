@@ -1,0 +1,32 @@
+.issuer-list, .filing-coverage {
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.issuer-list { margin-block: 18px; }
+.issuer-list:empty { display: none; }
+.issuer-list p { margin-bottom: 10px; }
+.issuer-match {
+  width: 100%;
+  padding: 14px 4px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+.issuer-match:hover { background: var(--surface); }
+.issuer-match strong, .filing-coverage strong { font-size: 15px; color: var(--ink); }
+.issuer-match small { display: block; font-size: 12px; margin-top: 3px; }
+.issuer-match span:last-child { display: flex; align-items: center; gap: 5px; color: var(--silver); flex: none; }
+.filing-coverage { margin: 0 0 26px; }
+.filing-coverage .panel-heading { flex-wrap: wrap; }
+.filing-coverage p { margin-top: 5px; }
+.filing-coverage .tools { flex-wrap: wrap; gap: 16px; }
+.listing-search { width: 100%; }
+.dialog .issuer-list { max-height: 45svh; overflow: auto; }
+@media (max-width: 540px) {
+  .issuer-match { flex-wrap: wrap; gap: 6px; }
+  .filing-coverage .tools { margin-block: 4px 10px; }
+}

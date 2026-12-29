@@ -1,0 +1,130 @@
+/* The sculpture is local, unwarped and still. A masked copy picks up a moving glint. */
+@font-face {
+  font-family: "Instrument";
+  src: url("./art/instrument-italic.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
+.entry {
+  --ink: #f5f5f3;
+  background: #040405;
+  color: var(--ink);
+  overflow: hidden;
+}
+.entry-frame {
+  display: grid;
+  position: relative;
+  align-items: center;
+  grid-template-columns: 49% 51%;
+  width: min(100%, 2000px);
+  min-height: max(560px, 100vh);
+  min-height: max(560px, 100svh);
+  margin: auto;
+  isolation: isolate;
+  background: inherit;
+}
+.entry-brand { position: absolute; top: clamp(32px, 6.1vh, 88px); left: 5.5%; }
+.entry .brand { font-size: clamp(21px, 1.8vw, 30px); }
+.sculpture {
+  grid-area: 1 / 2;
+  position: relative;
+  justify-self: center;
+  margin-right: 10%;
+  width: min(90%, 80vh);
+  mix-blend-mode: screen;
+  user-select: none;
+  transition: opacity .6s, translate .8s cubic-bezier(.2,.7,.2,1);
+}
+.sculpture img { display: block; width: 100%; height: auto; }
+.sculpture::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("./art/ribbon.webp") center / contain no-repeat;
+  mask: linear-gradient(115deg, transparent 36%, #000 50%, transparent 61%) 110% center / 360% 100%;
+  mix-blend-mode: screen;
+  opacity: .64;
+  animation: glint 3.3s .15s cubic-bezier(.4,0,.3,1) both;
+}
+@keyframes glint { to { mask-position: -10% center; } }
+.introduction, .sign-in {
+  grid-area: 1 / 1;
+  margin-left: 18%;
+  animation: appear .65s cubic-bezier(.18,.65,.16,1) both;
+}
+.introduction h1 {
+  font-size: min(7.12vw, 142px);
+  line-height: 1.02;
+  font-weight: 415;
+  letter-spacing: -.033em;
+  white-space: nowrap;
+}
+.introduction em {
+  font: italic 400 1.15em/1.02 "Instrument", Georgia, serif;
+  color: #e5e4e2;
+  letter-spacing: -.015em;
+}
+.continue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: clamp(35px, 5.4vh, 65px);
+  padding: 0 24px 0 28px;
+  min-height: 54px;
+  border-radius: 99px;
+  background: linear-gradient(165deg, white 10%, #e8e7e4);
+  color: #101012;
+  font-size: 16px;
+  font-weight: 530;
+  letter-spacing: -.025em;
+  box-shadow: inset 0 0 0 1px #ffffff50, 0 2px 5px #0002;
+  transition: box-shadow .3s, transform .25s;
+}
+.continue .forward { transition: transform .32s cubic-bezier(.2,.8,.3,1); }
+.continue:is(:hover, :focus-visible) { box-shadow: 0 2px 32px #e0efff20; }
+.continue:is(:hover, :focus-visible) .forward { transform: translateX(4px); }
+.continue:active { transform: scale(.97); }
+.sign-in { max-width: 356px; padding: 135px 0 78px; }
+.sign-in h1 { margin: 21px 0 32px; font-size: 50px; font-weight: 450; letter-spacing: -.029em; }
+.back { display: inline-flex; gap: 8px; align-items: center; color: var(--muted); }
+.back:hover { color: var(--ink); }
+.sign-in input { height: 48px; background: #121214; font-size: 16px; }
+.sign-in .continue { margin-top: 10px; }
+.signing-in .sculpture { opacity: .62; translate: 5% 0; }
+
+@media (max-aspect-ratio: 9/10), (max-width: 760px) and (orientation: portrait), (max-width: 480px) {
+  .entry-frame {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(24px, 4.4svh, 50px);
+    min-height: 100svh;
+    padding: 92px 0 max(48px, 7svh);
+  }
+  .entry-brand { top: clamp(24px, 4svh, 44px); left: 7%; }
+  .entry .brand { font-size: 20px; }
+  .sculpture { width: min(84vw, 43svh, 720px); margin: 0; }
+  .introduction { text-align: center; margin: 0; }
+  .introduction h1 { font-size: min(13.6vw, 7.45svh, 84px); line-height: 1.05; }
+  .continue { min-height: 50px; font-size: 15px; margin-top: clamp(28px, 4.6svh, 48px); }
+  .signing-in .sculpture { display: none; }
+  .sign-in { margin: 0; width: 86%; padding: 24px 0; }
+}
+@media (min-width: 481px) and (orientation: landscape) and (max-height: 560px) {
+  .entry-frame { min-height: 100svh; }
+  .entry-brand { top: 5svh; }
+  .entry .brand { font-size: 18px; }
+  .introduction { margin-top: 6vh; }
+  .introduction h1 { font-size: min(7vw, 14svh); }
+  .continue { min-height: 44px; font-size: 14px; margin-top: 5vh; }
+  .sign-in { padding-block: 76px 34px; }
+}
+@media (max-aspect-ratio: 9/10) and (min-width: 650px) {
+  .entry .brand { font-size: 25px; }
+  .entry-brand { top: 5svh; }
+  .continue { min-height: 54px; font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sculpture::after { display: none; }
+}
