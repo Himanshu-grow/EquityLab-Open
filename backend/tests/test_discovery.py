@@ -57,6 +57,14 @@ def downloads(monkeypatch):
     return calls
 
 
+@pytest.fixture
+def archived_infy():
+    # Skip before entering the API's worker thread, where pytest's skip exception
+    # cannot be handled as a normal provider error.
+    if any(not (FIXTURES / f'INFY-{year}.xml.gz').exists() for year in range(2022, 2027)):
+        pytest.skip('Optional private Infosys filing fixtures are not bundled')
+
+
 @pytest.mark.parametrize('symbol,source', XML, ids=[f"{k}-{s['year']}" for k, s in XML])
 def test_archived_exchange_statements(symbol, source, monkeypatch):
     issuer = DIRECTORY[symbol]
@@ -134,7 +142,7 @@ def test_search_and_invalid_input(signed_in, downloads):
     assert downloads == []
 
 
-def test_persistence_repeat_and_delete(signed_in, downloads):
+def test_persistence_repeat_and_delete(signed_in, downloads, archived_infy):
     cid = signed_in.post(SYNC, json=SELECTION).json()['company_id']
     company = f'/api/companies/{cid}'
     history = signed_in.get(company).json()['history']
@@ -160,7 +168,7 @@ def test_persistence_repeat_and_delete(signed_in, downloads):
         assert db.execute(select(schema.issuer_links).filter_by(company_id=cid)).first() is None
 
 
-def test_partial_failures_retry_only_missing(signed_in, downloads, monkeypatch):
+def test_partial_failures_retry_only_missing(signed_in, downloads, archived_infy, monkeypatch):
     original = annual.retrieve
 
     def unavailable(source):
@@ -181,7 +189,7 @@ def test_partial_failures_retry_only_missing(signed_in, downloads, monkeypatch):
     assert result['results'][1]['status'] == 'imported' and downloads == [2025]
 
 
-def test_preserves_existing_csv_and_price_identity(signed_in, downloads):
+def test_preserves_existing_csv_and_price_identity(signed_in, downloads, archived_infy):
     cid = signed_in.post('/api/companies', json={k: INFY[k] for k in ('name', 'symbol', 'sector')}).json()['id']
     company = f'/api/companies/{cid}'
     csv = TEMPLATE + '2026,123,45,,,,\n'
